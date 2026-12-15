@@ -18,6 +18,21 @@ A final-year ECE learning project by Arfa Khanam. A 256 × 8-bit synchronous RAM
 
 Results were obtained in Google Colab with Icarus Verilog 12.0 using seeds 42, 123 and 2026. A successful regression means the baseline passes or the injected defect is detected, not that the faulty hardware passes. The fault detection rate is for the three selected mutations only; it is not functional coverage.
 
+
+## Actual simulator output
+
+[View all simulation results, error logs and regression evidence](SIMULATION_RESULTS.md)
+
+| Experiment | Actual Icarus Verilog output | Original log |
+|---|---|---|
+| Fault 0 — Normal RAM | `SUMMARY checks=640 failures=0` | [Open log](evidence/baseline_manual.txt) |
+| Fault 1 — Address aliasing | `SUMMARY checks=640 failures=256` | [Open log](evidence/fault1_manual.txt) |
+| Fault 2 — Write disabled | `SUMMARY checks=640 failures=640` | [Open log](evidence/fault2_manual.txt) |
+| Fault 3 — LSB read corruption | `SUMMARY checks=640 failures=640` | [Log excerpt](evidence/fault3_manual_excerpt.txt) |
+
+- [Regression results — 12 simulations](evidence/reported_regression_summary.csv)
+- [Automated fault diagnosis results](evidence/reported_fault_diagnosis.csv)
+
 ## Architecture
 
 ```mermaid
@@ -83,4 +98,6 @@ The CSVs in `evidence/` are transcriptions of the Colab tables shared by the pro
 
 ## Scope and limitations
 
-Educational behavioral RAM, not a transistor-level SRAM or a DRAM controller. 
+Educational behavioral RAM, not a transistor-level SRAM or a DRAM controller.
+
+No UVM, SPICE, synthesis, LLM integration or simultaneous read/write verification is claimed. Diagnostic rules were evaluated on selected injected faults. AI assistance was used to draft code and documentation; the project author ran the HDL and Colab experiments.
