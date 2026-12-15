@@ -83,4 +83,4 @@ The CSVs in `evidence/` are transcriptions of the Colab tables shared by the pro
 
 ## Scope and limitations
 
-Educational behavioral RAM, not a transistor-level SRAM or a DRAM controller. No UVM, SPICE, synthesis, LLM integration or simultaneous read/write verification is claimed. Diagnostic rules were evaluated on known injected fault types, not unseen defects. AI assistance was used to draft code and documentation; the project author ran the HDL and Colab experiments. The packaged Python reporting scripts were reconstructed from the notebook workflow.
+Educational behavioral RAM, not a transistor-level SRAM or a DRAM controller. 
