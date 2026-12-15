@@ -49,7 +49,7 @@ Exit code expected: 0, received: 1
 
 ```text
 FAIL addr=253 expected=fd actual=fc parity=0
-FAIL addr=254 expected=fe actual=ff parity=0
+FAIL addr=254 expected=fe actua       l=ff parity=0
 FAIL addr=255 expected=04 actual=05 parity=0
 SUMMARY checks=640 failures=640
 FATAL: testbench.sv:37: Verification failed
@@ -68,8 +68,6 @@ The graph is recreated from the observed regression summary. Three runs per conf
 - [Reported automated fault diagnosis (CSV)](evidence/reported_fault_diagnosis.csv)
 - [Interactive EDA Playground simulation and waveform viewer](https://edaplayground.com/x/NpR3) (subject to saved visibility)
 
-## Waveforms
+<img width="821" height="141" alt="Screenshot 2026-12-15 151454" src="https://github.com/user-attachments/assets/f118e082-e5f6-474e-94b3-7c90f6db8433" />
 
-The baseline EPWave screenshot showed the clock, write enable, read enable, memory address, input data, output data and parity error. The output was initially unknown, as expected before the first read; parity error resolved low after valid data was read. To regenerate the waveform, run the baseline testbench with FAULT=0, enable **Open EPWave after run**, and select the DUT signals. Running `python3 regression.py` locally also produces VCD files.
 
-The original waveform screenshot and full Colab output files are not yet included. The CSVs are transcribed from the reported Colab output, and only a supplied excerpt is available for manual fault 3.
