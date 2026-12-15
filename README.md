@@ -79,7 +79,7 @@ Baseline waveforms can be viewed using EPWave or GTKWave after running the simul
 | `plot_results.py` | Regression plot |
 | `evidence/` | User-provided simulation evidence and transcribed result tables |
 
-The CSVs in `evidence/` are transcriptions of the Colab tables shared by the project author, not the original downloaded CSVs. Manual baseline and fault 1/2 logs are supplied; fault 3 is an excerpt. Replace the transcribed tables with the original Colab CSVs and add original regression logs if available. The SVG chart is regenerated from the reported regression results. Original screenshots are not included in this commit.
+The CSVs in `evidence/` are transcriptions of the Colab tables shared by the project author, not the original downloaded CSVs. Manual baseline and fault 1/2 logs are supplied; fault 3 is an excerpt. Replace the transcribed tables with the original Colab CSVs and add original regression logs if available. The SVG chart is regenerated from the reported regression results. Original screenshots are not included; the waveform can be regenerated using the simulator.
 
 ## Scope and limitations
 

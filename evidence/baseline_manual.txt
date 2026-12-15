@@ -1,0 +1,8 @@
+[2026-12-15 09:36:45 UTC] iverilog '-Wall' '-g2012' design.sv testbench.sv  && unbuffer vvp a.out  
+VCD info: dumpfile memory.vcd opened for output.
+SUMMARY checks=640 failures=0
+testbench.sv:38: $finish called at 10246000 (1ps)
+Finding VCD file...
+./memory.vcd
+[2026-12-15 09:36:45 UTC] Opening EPWave...
+Done

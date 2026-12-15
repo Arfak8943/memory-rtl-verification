@@ -1,0 +1,7 @@
+FAIL addr=253 expected=fd actual=fc parity=0
+FAIL addr=254 expected=fe actual=ff parity=0
+FAIL addr=255 expected=04 actual=05 parity=0
+SUMMARY checks=640 failures=640
+FATAL: testbench.sv:37: Verification failed
+       Time: 10246000  Scope: tb
+Exit code expected: 0, received: 1

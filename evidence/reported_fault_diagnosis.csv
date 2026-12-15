@@ -1,0 +1,13 @@
+Simulation,Checks,Failures,Diagnosis
+fault0_seed123,640,0,No failures found
+fault0_seed2026,640,0,No failures found
+fault0_seed42,640,0,No failures found
+fault1_seed123,640,256,Possible address aliasing or MSB error
+fault1_seed2026,640,256,Possible address aliasing or MSB error
+fault1_seed42,640,256,Possible address aliasing or MSB error
+fault2_seed123,640,640,Possible write failure or uninitialized memory
+fault2_seed2026,640,640,Possible write failure or uninitialized memory
+fault2_seed42,640,640,Possible write failure or uninitialized memory
+fault3_seed123,640,640,Consistent LSB data corruption
+fault3_seed2026,640,640,Consistent LSB data corruption
+fault3_seed42,640,640,Consistent LSB data corruption
